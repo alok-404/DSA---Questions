@@ -9,22 +9,13 @@
 class Solution {
 public:
     ListNode *getIntersectionNode(ListNode *headA, ListNode *headB) {
-        map<ListNode*, ListNode*>store;
+        ListNode *first = headA;
+        ListNode *second = headB;
 
-        ListNode* temp1 = headA;
-
-        while(temp1!=NULL){
-            store[temp1]=temp1;
-            temp1 = temp1->next;
+        while(first !=second){
+            first = (first==NULL)?headA: first->next;
+            second = (second == NULL)?headB: second->next;
         }
-        ListNode* temp2 = headB;
-        while(temp2!= NULL){
-            if(store.find(temp2)!=store.end()){
-                return temp2;
-            }
-            temp2 = temp2->next;
-        }
-        return NULL;
-        
+        return first;
     }
 };
