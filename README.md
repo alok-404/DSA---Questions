@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/alok-404/DSA---Questions/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/alok-404/DSA---Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/alok-404/DSA---Questions/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
 | [0189-rotate-array](https://github.com/alok-404/DSA---Questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/alok-404/DSA---Questions/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/alok-404/DSA---Questions/tree/master/0485-max-consecutive-ones) |
@@ -35,6 +36,7 @@
 | [0019-remove-nth-node-from-end-of-list](https://github.com/alok-404/DSA---Questions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/alok-404/DSA---Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/alok-404/DSA---Questions/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/alok-404/DSA---Questions/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/alok-404/DSA---Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/alok-404/DSA---Questions/tree/master/0142-linked-list-cycle-ii) |
@@ -79,6 +81,7 @@
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
@@ -147,4 +150,12 @@
 | ------- |
 | [0141-linked-list-cycle](https://github.com/alok-404/DSA---Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/alok-404/DSA---Questions/tree/master/0142-linked-list-cycle-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
