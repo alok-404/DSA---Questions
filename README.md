@@ -9,6 +9,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/alok-404/DSA---Questions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/alok-404/DSA---Questions/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/alok-404/DSA---Questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/alok-404/DSA---Questions/tree/master/0204-count-primes) |
 | [0485-max-consecutive-ones](https://github.com/alok-404/DSA---Questions/tree/master/0485-max-consecutive-ones) |
@@ -20,6 +21,7 @@
 | [0141-linked-list-cycle](https://github.com/alok-404/DSA---Questions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/alok-404/DSA---Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/alok-404/DSA---Questions/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 ## Math
 |  |
 | ------- |
@@ -85,6 +87,7 @@
 | ------- |
 | [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/alok-404/DSA---Questions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
@@ -167,8 +170,17 @@
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/alok-404/DSA---Questions/tree/master/0148-sort-list) |
+| [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 ## Merge Sort
 |  |
 | ------- |
 | [0148-sort-list](https://github.com/alok-404/DSA---Questions/tree/master/0148-sort-list) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
