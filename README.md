@@ -12,6 +12,7 @@
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/alok-404/DSA---Questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/alok-404/DSA---Questions/tree/master/0204-count-primes) |
+| [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
 | [0485-max-consecutive-ones](https://github.com/alok-404/DSA---Questions/tree/master/0485-max-consecutive-ones) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Hash Table
@@ -22,6 +23,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/alok-404/DSA---Questions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/alok-404/DSA---Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
 ## Math
 |  |
 | ------- |
@@ -88,6 +90,7 @@
 | [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
 | [0148-sort-list](https://github.com/alok-404/DSA---Questions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
@@ -179,8 +182,10 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
