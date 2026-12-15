@@ -12,6 +12,7 @@
 | [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/alok-404/DSA---Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/alok-404/DSA---Questions/tree/master/0152-maximum-product-subarray) |
+| [0162-find-peak-element](https://github.com/alok-404/DSA---Questions/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/alok-404/DSA---Questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/alok-404/DSA---Questions/tree/master/0204-count-primes) |
@@ -81,6 +82,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0162-find-peak-element](https://github.com/alok-404/DSA---Questions/tree/master/0162-find-peak-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
