@@ -10,6 +10,7 @@
 | [0027-remove-element](https://github.com/alok-404/DSA---Questions/tree/master/0027-remove-element) |
 | [0053-maximum-subarray](https://github.com/alok-404/DSA---Questions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/alok-404/DSA---Questions/tree/master/0075-sort-colors) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/alok-404/DSA---Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/alok-404/DSA---Questions/tree/master/0128-longest-consecutive-sequence) |
 | [0152-maximum-product-subarray](https://github.com/alok-404/DSA---Questions/tree/master/0152-maximum-product-subarray) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/alok-404/DSA---Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
@@ -83,6 +84,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/alok-404/DSA---Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/alok-404/DSA---Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/alok-404/DSA---Questions/tree/master/0162-find-peak-element) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
