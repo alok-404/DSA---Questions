@@ -116,6 +116,7 @@
 | [0344-reverse-string](https://github.com/alok-404/DSA---Questions/tree/master/0344-reverse-string) |
 | [0345-reverse-vowels-of-a-string](https://github.com/alok-404/DSA---Questions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0415-add-strings](https://github.com/alok-404/DSA---Questions/tree/master/0415-add-strings) |
+| [0796-rotate-string](https://github.com/alok-404/DSA---Questions/tree/master/0796-rotate-string) |
 ## Linked List
 |  |
 | ------- |
@@ -211,4 +212,8 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/alok-404/DSA---Questions/tree/master/0128-longest-consecutive-sequence) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/alok-404/DSA---Questions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
