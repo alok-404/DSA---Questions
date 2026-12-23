@@ -21,6 +21,7 @@
 | [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
 | [0485-max-consecutive-ones](https://github.com/alok-404/DSA---Questions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/alok-404/DSA---Questions/tree/master/0560-subarray-sum-equals-k) |
+| [1470-shuffle-the-array](https://github.com/alok-404/DSA---Questions/tree/master/1470-shuffle-the-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1929-concatenation-of-array](https://github.com/alok-404/DSA---Questions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
