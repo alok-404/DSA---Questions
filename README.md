@@ -22,6 +22,7 @@
 | [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
 | [0485-max-consecutive-ones](https://github.com/alok-404/DSA---Questions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/alok-404/DSA---Questions/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/alok-404/DSA---Questions/tree/master/1470-shuffle-the-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1929-concatenation-of-array](https://github.com/alok-404/DSA---Questions/tree/master/1929-concatenation-of-array) |
@@ -36,6 +37,7 @@
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/alok-404/DSA---Questions/tree/master/0560-subarray-sum-equals-k) |
+| [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
 ## Math
 |  |
 | ------- |
@@ -107,6 +109,7 @@
 | [0148-sort-list](https://github.com/alok-404/DSA---Questions/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
+| [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Prefix Sum
 |  |
@@ -221,4 +224,8 @@
 |  |
 | ------- |
 | [0796-rotate-string](https://github.com/alok-404/DSA---Questions/tree/master/0796-rotate-string) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
