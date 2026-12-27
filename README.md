@@ -20,6 +20,7 @@
 | [0189-rotate-array](https://github.com/alok-404/DSA---Questions/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/alok-404/DSA---Questions/tree/master/0204-count-primes) |
 | [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/alok-404/DSA---Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/alok-404/DSA---Questions/tree/master/0485-max-consecutive-ones) |
 | [0560-subarray-sum-equals-k](https://github.com/alok-404/DSA---Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
@@ -37,6 +38,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/alok-404/DSA---Questions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/alok-404/DSA---Questions/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/alok-404/DSA---Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/alok-404/DSA---Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
