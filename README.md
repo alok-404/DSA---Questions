@@ -25,6 +25,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/alok-404/DSA---Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/alok-404/DSA---Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1441-build-an-array-with-stack-operations](https://github.com/alok-404/DSA---Questions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/alok-404/DSA---Questions/tree/master/1470-shuffle-the-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1929-concatenation-of-array](https://github.com/alok-404/DSA---Questions/tree/master/1929-concatenation-of-array) |
@@ -156,6 +157,7 @@
 |  |
 | ------- |
 | [0415-add-strings](https://github.com/alok-404/DSA---Questions/tree/master/0415-add-strings) |
+| [1441-build-an-array-with-stack-operations](https://github.com/alok-404/DSA---Questions/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/alok-404/DSA---Questions/tree/master/1929-concatenation-of-array) |
 ## Tree
 |  |
@@ -179,6 +181,7 @@
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/alok-404/DSA---Questions/tree/master/0094-binary-tree-inorder-traversal) |
 | [0234-palindrome-linked-list](https://github.com/alok-404/DSA---Questions/tree/master/0234-palindrome-linked-list) |
+| [1441-build-an-array-with-stack-operations](https://github.com/alok-404/DSA---Questions/tree/master/1441-build-an-array-with-stack-operations) |
 ## Depth-First Search
 |  |
 | ------- |
