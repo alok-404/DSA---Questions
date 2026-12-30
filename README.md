@@ -30,6 +30,7 @@
 | [1470-shuffle-the-array](https://github.com/alok-404/DSA---Questions/tree/master/1470-shuffle-the-array) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1929-concatenation-of-array](https://github.com/alok-404/DSA---Questions/tree/master/1929-concatenation-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/alok-404/DSA---Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,6 +45,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/alok-404/DSA---Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/alok-404/DSA---Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/alok-404/DSA---Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
 | ------- |
@@ -133,6 +135,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/alok-404/DSA---Questions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0415-add-strings](https://github.com/alok-404/DSA---Questions/tree/master/0415-add-strings) |
 | [0796-rotate-string](https://github.com/alok-404/DSA---Questions/tree/master/0796-rotate-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/alok-404/DSA---Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
 | ------- |
@@ -217,6 +220,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/alok-404/DSA---Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/alok-404/DSA---Questions/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/alok-404/DSA---Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
