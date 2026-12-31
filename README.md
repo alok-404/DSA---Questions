@@ -247,4 +247,8 @@
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/alok-404/DSA---Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/alok-404/DSA---Questions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
