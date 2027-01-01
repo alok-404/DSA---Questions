@@ -102,6 +102,7 @@
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/alok-404/DSA---Questions/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/alok-404/DSA---Questions/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/alok-404/DSA---Questions/tree/master/0162-find-peak-element) |
+| [0278-first-bad-version](https://github.com/alok-404/DSA---Questions/tree/master/0278-first-bad-version) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/alok-404/DSA---Questions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Greedy
 |  |
@@ -251,4 +252,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/alok-404/DSA---Questions/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/alok-404/DSA---Questions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
