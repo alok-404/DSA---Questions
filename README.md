@@ -45,6 +45,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/alok-404/DSA---Questions/tree/master/0560-subarray-sum-equals-k) |
 | [0645-set-mismatch](https://github.com/alok-404/DSA---Questions/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/alok-404/DSA---Questions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/alok-404/DSA---Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/alok-404/DSA---Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Math
 |  |
@@ -136,6 +137,7 @@
 | [0345-reverse-vowels-of-a-string](https://github.com/alok-404/DSA---Questions/tree/master/0345-reverse-vowels-of-a-string) |
 | [0415-add-strings](https://github.com/alok-404/DSA---Questions/tree/master/0415-add-strings) |
 | [0796-rotate-string](https://github.com/alok-404/DSA---Questions/tree/master/0796-rotate-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/alok-404/DSA---Questions/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/alok-404/DSA---Questions/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
